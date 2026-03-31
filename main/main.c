@@ -1137,10 +1137,6 @@ PHPAPI ZEND_COLD void php_verror(const char *docref, const char *params, int typ
 	/* if we still have memory then format the origin */
 	if (is_function) {
 		zend_string *dynamic_params = NULL;
-		/*
-		 * By default, this is disabled because it requires rewriting
-		 * almost all PHPT files.
-		 */
 		if (PG(error_ignore_args) == false) {
 			dynamic_params = zend_trace_current_function_args_string();
 		}
