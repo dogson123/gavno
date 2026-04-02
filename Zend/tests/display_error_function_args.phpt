@@ -1,7 +1,7 @@
 --TEST--
 Displaying function arguments in errors
 --INI--
-error_ignore_args=Off
+error_include_args=On
 --FILE--
 <?php
 
@@ -12,7 +12,7 @@ unlink('/');
 // XXX: May be better to provide a new zend_test func?
 password_hash("test", PASSWORD_BCRYPT, array("salt" => "123456789012345678901" . chr(0)));
 
-ini_set("error_ignore_args", "On");
+ini_set("error_include_args", "Off");
 
 unlink('/');
 password_hash("test", PASSWORD_BCRYPT, array("salt" => "123456789012345678901" . chr(0)));
