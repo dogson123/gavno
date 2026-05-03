@@ -136,6 +136,9 @@ PHP                                                                        NEWS
 - Session:
   . Fixed bug 71162 (updateTimestamp never called when session data is empty).
     (Girgias)
+  . Changed defaults of session.use_strict_mode (now 1), session.cookie_httponly
+    (now 1) and session.cookie_samesite (now "Lax") to provide secure session
+    behavior out of the box. (RFC: Secure Session Configuration Defaults)
 
 - Soap:
   . Soap::__setCookie() when cookie name is a digit is now not stored and
