@@ -2,6 +2,8 @@
  * Stub hash: e1fb73f5a5f455a3a1eb871e670f26b671da0407
  * Has decl header: yes */
 
+#include "zend_attributes.h"
+
 ZEND_BEGIN_ARG_WITH_RETURN_TYPE_INFO_EX(arginfo_zend_trigger_bailout, 0, 0, IS_NEVER, 0)
 ZEND_END_ARG_INFO()
 
